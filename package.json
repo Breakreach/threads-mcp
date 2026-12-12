@@ -1,0 +1,54 @@
+{
+  "name": "@breakreach/threads-mcp",
+  "version": "0.2.0",
+  "description": "Threads MCP server: post and schedule text, a photo or a video, read the replies and answer them, pull post insights, from Claude, ChatGPT or Cursor.",
+  "keywords": [
+    "threads mcp",
+    "threads mcp server",
+    "mcp server",
+    "model context protocol",
+    "threads api",
+    "post to threads",
+    "schedule threads posts",
+    "claude",
+    "chatgpt",
+    "cursor"
+  ],
+  "homepage": "https://github.com/Breakreach/threads-mcp",
+  "bugs": "https://github.com/Breakreach/threads-mcp/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Breakreach/threads-mcp.git"
+  },
+  "license": "MIT",
+  "author": "Breakreach (https://www.breakreach.com)",
+  "type": "module",
+  "bin": {
+    "threads-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "mcpName": "com.breakreach/threads-mcp",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "smoke": "node scripts/smoke.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
